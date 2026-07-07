@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My HTML Portfolio">
+    <title>My Portfolio</title>
+    <link rel="icon" href="favicon.ico">
+</head>
+
+<body>
+
+    
+    <header>
+        <h2>Abdelrahman Yehia Portfolio</h2>
+
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#courses">Courses</a> |
+            <a href="#gallery">Gallery</a> |
+            <a href="#contact">Contact</a> |
+            <a href="#faq">FAQ</a>
+        </nav>
+
+        <hr>
+    </header>
+
+    <main>
+
+      
+        <section id="about">
+            <h1>Welcome To My Portfolio</h1>
+
+            <p>
+                Hello, I'm <strong>Abdelrahman Yehia</strong>.
+                I'm learning <mark>Frontend Development</mark>
+                using <em>HTML, CSS and JavaScript.</em>
+            </p>
+
+            <img src="./images/1783250727621.jpg"
+                alt="Profile Image"
+                width="200">
+
+            <hr>
+        </section>
+
+        
+        <section id="skills">
+
+            <h2>My Skills</h2>
+
+            <h3>Skills</h3>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Git & GitHub</li>
+            </ul>
+
+            <h3>Learning Roadmap</h3>
+
+            <ol>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+            </ol>
+
+            <p>
+                I want to become a
+                <strong>Professional Frontend Developer</strong>
+                and build
+                <mark>Modern Websites</mark>.
+            </p>
+
+            <hr>
+
+        </section>
+
+        
+        <section id="courses">
+
+            <h2>My Courses</h2>
+
+            <table border="1">
+
+                <caption>Completed Courses</caption>
+
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>Duration</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>HTML</td>
+                        <td>1 Month</td>
+                        <td rowspan="2">Completed</td>
+                    </tr>
+
+                    <tr>
+                        <td>CSS</td>
+                        <td>1 Month</td>
+                    </tr>
+
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>2 Months</td>
+                        <td>In Progress</td>
+                    </tr>
+
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="3">Total Courses: 3</td>
+                    </tr>
+                </tfoot>
+
+            </table>
+
+            <hr>
+
+        </section>
+
+      
+        <section id="gallery">
+
+            <h2>Gallery</h2>
+
+            <figure>
+                <img src="./images/11a34ae3b6b4a525934fe1d324b994a3.jpg"
+                    alt="Project One">
+                <figcaption>Project One</figcaption>
+            </figure>
+
+            <figure>
+                <img src="./images/20309f19-b7e9-4d52-afb3-b5f5ad2f3c10.jpg"
+                    alt="Project Two">
+                <figcaption>Project Two</figcaption>
+            </figure>
+
+            <figure>
+                <img src="./images/download (1).png"
+                    alt="Project Three">
+                <figcaption>Project Three</figcaption>
+            </figure>
+
+            <hr>
+
+        </section>
+
+       
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <form>
+
+                <label for="name">Full Name</label><br>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    required>
+
+                <br><br>
+
+                <label for="email">Email</label><br>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required>
+
+                <br><br>
+
+                <label for="phone">Phone</label><br>
+                <input
+                    type="tel"
+                    id="phone">
+
+                <br><br>
+
+                <label for="birth">Birth Date</label><br>
+                <input
+                    type="date"
+                    id="birth">
+
+                <br><br>
+
+                <label for="subject">Subject</label><br>
+
+                <select id="subject">
+                    <option>Web Design</option>
+                    <option>Frontend</option>
+                    <option>Backend</option>
+                </select>
+
+                <br><br>
+
+                <p>Preferred Contact Method</p>
+
+                <input
+                    type="radio"
+                    id="emailMethod"
+                    name="contact">
+
+                <label for="emailMethod">Email</label>
+
+                <input
+                    type="radio"
+                    id="phoneMethod"
+                    name="contact">
+
+                <label for="phoneMethod">Phone</label>
+
+                <br><br>
+
+                <input
+                    type="checkbox"
+                    id="agree">
+
+                <label for="agree">
+                    I agree to the terms.
+                </label>
+
+                <br><br>
+
+                <label for="message">Message</label><br>
+
+                <textarea
+                    id="message"
+                    rows="5"
+                    cols="40"
+                    placeholder="Write your message">
+                </textarea>
+
+                <br><br>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+
+            </form>
+
+            <hr>
+
+        </section>
+
+      
+        <section id="faq">
+
+            <h2>FAQ</h2>
+
+            <details>
+                <summary>Who are you?</summary>
+                <p>I am a Frontend Developer.</p>
+            </details>
+
+            <details>
+                <summary>What are you learning?</summary>
+                <p>HTML, CSS, JavaScript and React.</p>
+            </details>
+
+            <details>
+                <summary>How can I contact you?</summary>
+                <p>Using the contact form above.</p>
+            </details>
+
+            <hr>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <address>
+            Email: abdoyehia33457@gmail.com@email.com
+            <br>
+            Cairo, Egypt
+        </address>
+
+        <p>&copy; 2026 Abdelrahman Yehia. All Rights Reserved.</p>
+
+        <a href="https://github.com" target="_blank">GitHub</a> |
+        <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+
+    </footer>
+
+</body>
+
+</html>
+```
