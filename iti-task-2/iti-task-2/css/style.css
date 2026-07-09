@@ -1,0 +1,53 @@
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    padding: 0px;
+}
+h1{
+    color: red;
+    text-align: center;
+}
+nav{
+    background-color: #f4f4f4;
+    color: rgb(167, 0, 0);
+    padding: 10px;
+    text-align: center; 
+    margin-bottom: 20px;
+}
+h2{
+        text-align: center;
+        color: rgb(5, 17, 238);
+    }
+    p{
+        text-align: center;
+        color: rgb(11, 9, 106);
+    }
+button{
+    background-color: rgb(255, 0, 0);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.submit{
+    background-color: rgb(255, 0, 0);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+fieldset{
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #fff;
+}
+legend{
+    font-weight: bold;
+    color: #333;
+    font-size: 1.2em;
+    text-transform: uppercase;
+}
